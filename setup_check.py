@@ -7,4 +7,4 @@ def add(left: int, right: int) -> int:
 
 if __name__ == "__main__":
     assert add(2, 3) == 5
-    print("VS_CODE_EDITOR_OK")
+    print("VS_CODE_CODEX_OK")
